@@ -1,0 +1,22 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 30px;
+    background: #B59E7D;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 5px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#output {
+    margin-top: 20px;
+}
